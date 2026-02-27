@@ -15,7 +15,7 @@ As someone actively exploring opportunities in the data field, I built this dash
 
 #### Dashboard File
 You can find the file for the dashboard here:
-[Job Dashboard](/Data_Jobs_v1/Job_Dashboard.pbix) 
+[Job Dashboard](/Data_Jobs_v1) 
 ### Skills Utilized
 
 This project was a journey through key Power BI features. Here's a look at what I mastered:
@@ -74,7 +74,7 @@ Building this dashboard taught me how to translate messy, real-world data into s
 I developed this interactive Power BI dashboard to demystify the complex 2024 data job market, providing actionable salary and skill insights for career transitioners.
 
 #### Dashboard File
-You can find the file for the dashboard here: ['Job Dashboard 2.0' ](/Data_Jobs_v2/Project_DashBoard_2.0.pbix) 
+You can find the file for the dashboard here: ['Job Dashboard 2.0' ](/Data_Jobs_v2) 
 
 ### Key Competencies Demonstrated
 
